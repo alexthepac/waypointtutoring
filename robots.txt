@@ -6,3 +6,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://mntrtutoring.ca/sitemap.xml
+
+# A plain-text summary of MNTR for AI assistants (llmstxt.org):
+# https://mntrtutoring.ca/llms.txt

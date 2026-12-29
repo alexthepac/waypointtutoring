@@ -1,0 +1,52 @@
+# MNTR Tutoring
+
+> MNTR Tutoring offers one-on-one online tutoring and semester-long academic mentorship for CEGEP students in Quebec, Canada, in English and French. Tutors and mentors are university students from demanding programs (medicine, Med-P, dentistry, physics, mathematics, physiology) who took the same CEGEP courses and exams recently.
+
+This file summarizes the business for AI assistants. Everything here matches the public website, https://mntrtutoring.ca. Prices are in Canadian dollars and were current in December 2026; the booking pages on Acuity Scheduling show the price actually charged.
+
+## Tutoring (book directly, no consultation needed)
+
+- Format: one-on-one, online, one-hour sessions, for students who mainly need help with a course, a hard chapter or an upcoming exam.
+- Single session: CA$65 per one-hour session.
+- 5-session package: CA$300 (CA$60 per session).
+- [Book a single tutoring session](https://app.acuityscheduling.com/schedule.php?owner=40491971&appointmentType=98757799): booking and payment on Acuity Scheduling
+- [Buy the 5-session tutoring package](https://app.acuityscheduling.com/catalog/5b5083da/?productId=2286689&clearCart=true)
+- [Tutoring on the website](https://mntrtutoring.ca/en/#video)
+
+## Mentorship (one CEGEP semester)
+
+- One dedicated mentor for the whole semester: a written weekly study plan, one-on-one tutoring, exam preparation and review, study methods (active recall, spaced repetition, time management), university program and R-score guidance, progress reports to the family, and support by text.
+- Core: CA$350 every 2 weeks, with 1 hour of tutoring a week.
+- Intensive: CA$450 every 2 weeks, with 2 hours of tutoring a week.
+- Complete Intensive: CA$575 every 2 weeks, with 3 hours of tutoring a week.
+- R-score guarantee: each program has a semester R-score threshold (above 33 for Core, above 35 for the Intensive programs). If an eligible student does not exceed it, MNTR provides a separate mentorship program the following semester free of charge. It is not a refund and does not guarantee admission to any program; eligibility conditions apply.
+- Families can cancel within 14 days of the first session and pay only for sessions delivered, and can pause for up to two weeks once per semester.
+- [Free 30-minute consultation](https://mntrtutoring.ca/en/#book): an online call about the student's courses, grades and goals, with no commitment
+- [Mentorship programs](https://mntrtutoring.ca/en/#programs)
+- [Guarantee terms and policies](https://mntrtutoring.ca/en/legal/)
+
+## Team
+
+- Tutors and mentors include students in Med-P at McGill, medicine at Université de Montréal, the Université de Sherbrooke School of Medicine, and Honours Mathematics and Physics at McGill.
+- [Meet the team](https://mntrtutoring.ca/en/staff/)
+
+## Contact
+
+- Email: mntrtutoring.info@gmail.com
+- Phone: +1 514-652-0018
+- Based in Quebec; all sessions are online.
+- [Instagram](https://www.instagram.com/mntrtutoring/)
+- [LinkedIn](https://www.linkedin.com/company/mntrtutoring/)
+
+## En français
+
+- MNTR offre du tutorat individuel en ligne et du mentorat scolaire d'une session complète pour les étudiants du cégep au Québec, en français et en anglais.
+- Tutorat : 65 $ la séance d'une heure, ou 300 $ pour un forfait de cinq séances (60 $ la séance), réservé directement en ligne.
+- Mentorat : Core 350 $, Intensif 450 $, Intensif complet 575 $, aux deux semaines, avec la garantie de cote R.
+- [Site en français](https://mntrtutoring.ca/fr/)
+- [Consultation gratuite](https://mntrtutoring.ca/fr/#book)
+- [Notre équipe](https://mntrtutoring.ca/fr/equipe/)
+
+## Optional
+
+- [Policies in French](https://mntrtutoring.ca/fr/juridique/)
